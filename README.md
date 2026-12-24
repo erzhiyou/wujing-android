@@ -5,6 +5,12 @@
 > **核心理念**：把雾，留在你想留的地方。  
 > **隐私承诺**：全部推理与合成均在设备本地完成，`AndroidManifest.xml` **未声明 `INTERNET` 权限**，照片与视频绝不离开手机。
 
+## 快速下载（直接安装 / 源码包）
+
+- **Android 手机安装包（直接安装）**：[wujing-5.0-arm64-release.apk](https://github.com/erzhiyou/wujing-android/releases/download/v5.0/wujing-5.0-arm64-release.apk)（`69.1 MB`，`versionCode=21`，仅 `arm64-v8a`，Android 7.0+）
+- **完整干净源码包**：[wujing-5.0-source.zip](https://github.com/erzhiyou/wujing-android/releases/download/v5.0/wujing-5.0-source.zip)（`31.6 MB`，含 54 个文件与两个端侧模型）
+- **全部发布说明与 SHA-256 校验**：[Releases · v5.0](https://github.com/erzhiyou/wujing-android/releases/tag/v5.0)
+
 ---
 
 ## 核心特性
