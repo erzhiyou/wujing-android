@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Wujing" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#14B8A6</item>
+        <item name="colorPrimaryDark">#0A1015</item>
+        <item name="colorAccent">#2DD4BF</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:statusBarColor">@color/status_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#0A1015</item>
+    </style>
+</resources>
